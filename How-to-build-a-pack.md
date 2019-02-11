@@ -72,6 +72,8 @@ Here is a list of currently used configurations ( '|' means either-or):
 * _"etiquette"|"studying"_
 * _"maid"|"cleaning"|"waitress"|"bunny"_
 * _"bc *"|"2c *"_
+### jail
+* _"girlmeets", "sad", "indoors", "dungeon", "ripped"_ - meeting a girl in the jail
 ## sexual acts
 ###  before
 * _"beach", "swimsuit", ["nude"]_
