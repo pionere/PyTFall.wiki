@@ -28,15 +28,15 @@ In order to have a complete pack, you need images with the following tags:
 * _"profile", "angry"_        -  pr-e1  -         shown on character profile and in some fallback cases
 * _"profile", "happy"_        -  pr-e5  -         same as above
 * _"profile", "sad"_          -  pr-e9  -         same as above
-* _"girlmeets", "no bg"_      -  pa-l2  -         when meeting girls on the street
+* _"girlmeets", "no bg"_      -  pa-l1  -         when meeting girls on the street
 * _"girlmeets", "beach"_      -  pa-l5  -         meeting girls on the beach
-* _"sex", "no bg"_            -  sx-l2  -         event in tavern
-* _"nude", "no bg"_           -  nd-l2  -         fallback for sexual encounters
-* _"after sex", "no bg"_      -  cu-l2  -         fallback for sexual encounters + brothel job
+* _"sex", "no bg"_            -  sx-l1  -         event in tavern
+* _"nude", "no bg"_           -  nd-l1  -         fallback for sexual encounters
+* _"after sex", "no bg"_      -  cu-l1  -         fallback for sexual encounters + brothel job
 * _"beach", "rest"_           -  l5-pc  -         resting on the beach with a team
 * _"beach", "bc handjob"_     -  l5-sr  -         event during resting on the beach (add "sex"/sx tag to restrict usage of the image)
 * _"fighting"_                -  a8     -         guarding job
-* _"stripping", "no bg"_      -  a1-l2  -         strip-bar job
+* _"stripping", "no bg"_      -  a1-l1  -         strip-bar job
 * _"maid"_                    -  a3     -         cleaning job
 
 **_If you did everything right, the pack is ready for the game!_**
