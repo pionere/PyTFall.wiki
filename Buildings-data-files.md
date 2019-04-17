@@ -10,11 +10,11 @@ Since upgrades are referenced by businesses (and buildings) and businesses/adver
 - "desc": a free text to describe the advert to make modifiers/bonus visible to the user. Optional field.
 - "price": price of the advert, charged only once. Optional field (default is 0).
 - "upkeep": cost of the advert, charged daily. Optional field (default is 0).
+- "unique": a boolean value. If true, the advert is deactivated at the end of the day. Optional field (default is False).
 ## Modifier Fields
 - "client": raises the minimum number of the expected clients. Optional field (default is 0).
 - "fame": a pair (list) of integers. the daily fame modifier randomized between the two values. Optional field (default is [0, 0]).
 - "reputation": a pair (list) of integers. the daily reputation modifier randomized between the two values. Optional field (default is [0, 0]).
-- "unique": a boolean value. If true, the advert is deactivated at the end of the day. Optional field (default is False).
 
 # Upgrade Data Fields
 ## General Fields
