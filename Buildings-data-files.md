@@ -1,8 +1,20 @@
-The buildings and their upgrades/businesses are configured by corresponding json files. Upgrades are described by 'upgrades.json', businesses by 'businesses.json' while buildings by 'buildings.json' in the content/db/buildings folder.
+The buildings and their upgrades/businesses/adverts are configured by corresponding json files. Upgrades are described by 'upgrades.json', businesses by 'businesses.json', adverts by 'adverts.json' while buildings by 'buildings.json' in the content/db/buildings folder.
 
 **I suggest to use notepad+ or atom to work with json files, or any other game files.**
 
-Since upgrades are referenced by businesses (and buildings) and businesses are referenced by buildings, the Data Fields are listed in a bottom-up order.
+Since upgrades are referenced by businesses (and buildings) and businesses/adverts are referenced by buildings, the Data Fields are listed in a bottom-up order.
+
+# Advert Data Fields
+## General Fields
+- "name": the unique identifier of the advert. Mandatory field.
+- "desc": a free text to describe the advert to make modifiers/bonus visible to the user. Optional field.
+- "price": price of the advert, charged only once. Optional field (default is 0).
+- "upkeep": cost of the advert, charged daily. Optional field (default is 0).
+## Modifier Fields
+- "client": raises the minimum number of the expected clients. Optional field (default is 0).
+- "fame": a pair (list) of integers. the daily fame modifier randomized between the two values. Optional field (default is [0, 0]).
+- "reputation": a pair (list) of integers. the daily reputation modifier randomized between the two values. Optional field (default is [0, 0]).
+- "unique": a boolean value. If true, the advert is deactivated at the end of the day. Optional field (default is False).
 
 # Upgrade Data Fields
 ## General Fields
@@ -30,13 +42,13 @@ Since upgrades are referenced by businesses (and buildings) and businesses are r
 ## 'Cost' Fields
 - "materials": a map of item.id/amount pairs. This is used as a base when the building cost of the building is calculated. Optional field.
 - "cost": The base to determine how much 'gold' does it cost to build the business. Optional field.
-- "duration": A pair of integer to determine the way the business is constructed. The first value sets the amount of days required to build the business, while the second is a job_effectiveness modifier applied to the business (subtracted from the workers effectiveness) while the construction is in progress (not implemented yet). Optional field.
+- "duration": A pair of integer to determine the way the business is constructed. The first value sets the amount of days required to build the business, while the second is a job_effectiveness modifier applied to the business (subtracted from the workers effectiveness) while the construction is in progress. Optional field.
 - "in_slots": The business occupies the given amount of in_slots of the building when built. Optional field.
 - "ex_slots": The business occupies the given amount of ex_slots of the building when built. Optional field.
 ## Expansion-'Cost' Fields
 - "exp_cap_materials": a map of item.id/amount pairs. This is used as a base when the building cost to expand the capacity of the business by 1. Optional field.
 - "exp_cap_cost": The base to determine how much 'gold' does it cost to expand the capacity of the business by 1. Optional field.
-- "exp_cap_duration": A pair of integer to determine the way the business is expanded. The first value sets the amount of days required to expand the business by 1, while the second is a job_effectiveness modifier applied to the business (subtracted from the workers effectiveness) while the construction is in progress (not implemented yet). Optional field.
+- "exp_cap_duration": A pair of integer to determine the way the business is expanded. The first value sets the amount of days required to expand the business by 1, while the second is a job_effectiveness modifier applied to the business (subtracted from the workers effectiveness) while the construction is in progress. Optional field.
 - "exp_cap_in_slots": The business-expansion increments the in_slots requirement of the business by the given amount. Optional field.
 - "exp_cap_ex_slots": The business-expansion increments the ex_slots requirement of the business by the given amount. Optional field.
 ## Other Fields
@@ -59,7 +71,7 @@ Since upgrades are referenced by businesses (and buildings) and businesses are r
 - "fame": The base fame of the building. Optional field (default is 0).
 - "rep": The base reputation of the building. Optional field (default is 0).
 - "tier": Tier (or quality) of the building. Determines the income/expense and many other things while handling the building. Optional field (default is 0).
-- "adverts": The possible adverts to use in the building. A list of strings (possible values:["Sign", "Flyers", "Magazine", "Billboard", "Girl", "Celebrity"]). Optional field (default is [] -> nothing)
+- "adverts": A list of adverts (referenced by their names) to use in the building. Optional field (default is [] -> nothing)
 - "allowed_businesses": list of businesses to be built in the building. One entry is either a string referencing a business, or a map/dict referencing a business by its class and overwriting some/all of its fields. Optional field (default is [] -> nothing)
 - "allowed_businesses": list of businesses which are pre-built in the building. One entry is a string referencing a business by its class. Optional field (default is [] -> nothing)
 - "allowed_upgrades": list of upgrades to be built in the building. One entry is a string referencing a upgrade by its class. Optional field (default is [] -> nothing)
@@ -79,6 +91,6 @@ Since upgrades are referenced by businesses (and buildings) and businesses are r
 - "layer": determines the order how the objects are added to the image. Objects with low order are added first. Optional field (default 0).
 - "location": a reference to an other section (by its name). a link is created so the user can 'walk' to the other section. Optional field (per default it is not set).
 - "dirt": the object is not shown if the dirt of the building is lower than the amount set by this field. Optional field (default 0)
-- "upgrade": the object is not shown if the building does not have the referenced (by its name) upgrade.
-- "business": the object is not shown if the building does not have the referenced (by its name) business.
-- "business_upgrade": the object is not shown if the building does not have the referenced (by 'business.name/upgrade.name') business-upgrade. E.g. "Cleaning Block/Closet" means the objects is not shown if the Cleaning Block of the building does not have a Closet upgrade.
+- "upgrade": the object is not shown if the building does not have the referenced (by its class) upgrade.
+- "business": the object is not shown if the building does not have the referenced (by its class) business.
+- "business_upgrade": the object is not shown if the building does not have the referenced (by 'business.class/upgrade.class') business-upgrade. E.g. "Cleaners/BroomCloset" means the objects is not shown if the Cleaners business of the building does not have a BroomCloset upgrade.
