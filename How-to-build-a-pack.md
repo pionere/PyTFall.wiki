@@ -35,9 +35,6 @@ In order to have a complete pack, you need images with the following tags:
 * _"after sex", "no bg"_      -  cu-l1  -         fallback for sexual encounters + brothel job
 * _"beach", "rest"_           -  l5-pc  -         resting on the beach with a team
 * _"beach", "bc handjob"_     -  l5-sr  -         event during resting on the beach (add "sex"/sx tag to restrict usage of the image)
-* _"fighting"_                -  a8     -         guarding job
-* _"stripping", "no bg"_      -  a1-l1  -         strip-bar job
-* _"maid"_                    -  a3     -         cleaning job
 
 **_If you did everything right, the pack is ready for the game!_**
 
@@ -45,8 +42,13 @@ With the minimal set, you will notice that the same image is selected over and o
 Here is a list of currently used configurations ( '|' means either-or):
 
 ### girls on the job
-* _"sleeping"|"reading"|"shopping"|"masturbation"|"sport"|"exercising"|"eating"|"bathing"|"rest"_ - used when the character is resting
+* _"sleeping"|"reading"|"shopping"|"masturbation"|"sport"|"exercising"|"eating"|"bathing"|"rest"|"onsen"_ - used when the character is resting
+* _"stripping", "no bg"_ - strip-bar job
 * _"waitress"_ - bartender job
+* _"healing"_ - nurse job
+* _"nature", "outdoors"_ - wrangler job
+* _"fighting"_ - guarding job
+* _"maid"_ - cleaning job
 * _"2c vaginal"|"2c anal"|"after sex"_ - brothel job
 * _"stripping", "stage"|"simple bg"|"no bg"|"indoors"_ - stripping job
 * _"nude", "no clothes"_ slavemarket
@@ -54,6 +56,7 @@ Here is a list of currently used configurations ( '|' means either-or):
 * _"girlmeets", "armor"_ - meeting a girl in the arena
 * _"girlmeets", "magic"_ - meeting a girl at the mage tower
 * _"girlmeets", "outdoors", "nature", "urban"_ - meeting a girl at the park
+* _"girlmeets", "suburb"_ - meeting a girl in the town
 * _"girlmeets", "urban", "outdoors"_ - meeting a girl on the main street
 * _"girlmeets", "schoolgirl", "indoors"_ - meeting a girl in the library
 * _"girlmeets", "nature", "wildness"_ - meeting a girl in the forest
@@ -61,6 +64,7 @@ Here is a list of currently used configurations ( '|' means either-or):
 * _"girlmeets", "swimsuit", "outdoors"_ - meeting a girl at the beach-cafe
 * _"beach", "bathing"|"sleeping"_ - resting on the beach
 * _"beach", "bc handjob"|"bc blowjob"|"bc footjob"|"bc titsjob"_ - beach event
+* _"beach"|"no bg", "sport"|"magic"|"swimsuit"_ - beach competition
 ### school (configured by school_courses.json)
 * _"beauty"|"studying"_
 * _"bdsm", "bdsm restrained"_
