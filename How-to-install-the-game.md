@@ -1,6 +1,6 @@
-* download renpy 7.1.3 from https://www.renpy.org/release/7.1.3
+* download renpy 7.3.2 from https://www.renpy.org/release/7.3.2
 * extract the content to folder XXX
-* copy (renpy.exe, renpy.sh, renpy.py, renpy/, lib/) from XXX/renpy-7.1.3-sdk to YYY
+* copy (renpy.exe, renpy.sh, renpy.py, renpy/, lib/) from XXX/renpy-7.3.2-sdk to YYY
 * download PyTFall from github as zip
 * extract the zip to folder XXX
 * copy (game/) to YYY
