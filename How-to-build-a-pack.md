@@ -35,6 +35,10 @@ In order to have a complete pack, you need images with the following tags:
 * _"after sex", "no bg"_      -  cu-l1  -         fallback for sexual encounters + brothel job
 * _"beach", "rest"_           -  l5-pc  -         resting on the beach with a team
 * _"beach", "bc handjob"_     -  l5-sr  -         event during resting on the beach (add "sex"/sx tag to restrict usage of the image)
+* _"formal", "no bg"_         -  c2-l1  -         guests at the fashion show event
+* clothing, _"stage"_         -  c*-l8  -         models of the fashion show. Clothing can be any of lingerie, indoor, formal, everyday, cosplay, cow, cat, bunny, dog, yukata, ninja, maid, swimsuit, sportswear, schoolgirl, nurse and miko
+* act, _"indoors"_            -  s*-l4  -         swinger club event. Act can be any of 2c analtoy, 2c anal, 2c vaginaltoy, 2c vaginal, bc lickpussy, bc blowjob, group and bdsm
+* _"lingerie", "indoors"_     -  c9-l4  -         swinger club event.
 
 **_If you did everything right, the pack is ready for the game!_**
 
