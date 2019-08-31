@@ -35,9 +35,10 @@ In order to have a complete pack, you need images with the following tags:
 * _"after sex", "no bg"_      -  cu-l1  -         fallback for sexual encounters + brothel job
 * _"beach", "rest"_           -  l5-pc  -         resting on the beach with a team
 * _"beach", "bc handjob"_     -  l5-sr  -         event during resting on the beach (add "sex"/sx tag to restrict usage of the image)
+* _"beach"_, act              -  l5-a*  -         event on the beach. Act can be any of swimsuit, magic or sport.
 * _"formal", "no bg"_         -  c2-l1  -         guests at the fashion show event
-* clothing, _"stage"_         -  c*-l8  -         models of the fashion show. Clothing can be any of lingerie, indoor, formal, everyday, cosplay, cow, cat, bunny, dog, yukata, ninja, maid, swimsuit, sportswear, schoolgirl, nurse and miko
-* act, _"indoors"_            -  s*-l4  -         swinger club event. Act can be any of 2c analtoy, 2c anal, 2c vaginaltoy, 2c vaginal, bc lickpussy, bc blowjob, group and bdsm
+* clothing, _"stage"_         -  c*-l8  -         models of the fashion show. Clothing can be any of lingerie, indoor, formal, everyday, yukata, maid, swimsuit, sportswear, schoolgirl, nurse or miko
+* act, _"indoors"_            -  s*-l4  -         swinger club event. Act can be any of 2c analtoy, 2c anal, 2c vaginaltoy, 2c vaginal, bc lickpussy, bc blowjob, group or bdsm
 * _"lingerie", "indoors"_     -  c9-l4  -         swinger club event.
 
 **_If you did everything right, the pack is ready for the game!_**
@@ -66,9 +67,6 @@ Here is a list of currently used configurations ( '|' means either-or):
 * _"girlmeets", "nature", "wildness"_ - meeting a girl in the forest
 * _"girlmeets", "pool"|"beach"|["swimsuit", "no bg"]_ - meeting a girl at the pool or on the beach
 * _"girlmeets", "swimsuit", "outdoors"_ - meeting a girl at the beach-cafe
-* _"beach", "bathing"|"sleeping"_ - resting on the beach
-* _"beach", "bc handjob"|"bc blowjob"|"bc footjob"|"bc titsjob"_ - beach event
-* _"beach"|"no bg", "sport"|"magic"|"swimsuit"_ - beach competition
 ### school (configured by school_courses.json)
 * _"beauty"|"studying"_
 * _"bdsm", "bdsm restrained"_
@@ -82,6 +80,15 @@ Here is a list of currently used configurations ( '|' means either-or):
 * _"bc *"|"2c *"_
 ### jail
 * _"girlmeets", "sad", "indoors", "dungeon", "ripped"_ - meeting a girl in the jail
+### events
+* _"beach", "bathing"|"sleeping"_ - resting on the beach
+* _"beach", "bc handjob"|"bc blowjob"|"bc footjob"|"bc titsjob"_ - beach event
+* _"beach"|"no bg", "sport"|"magic"|"swimsuit"_ - beach competition
+* _"formal", "no bg", "eating"_ - guests at the fashion show event
+* _"lingerie"|"indoor"|"formal"|"everyday"|"yukata"|"maid"|"swimsuit"|"sportswear"|"schoolgirl"|"nurse"|"miko", "stage", "revealing"_ models of the fashion show.
+* _"2c analtoy"|"2c anal"|"2c vaginaltoy"|"2c vaginal"|"bc lickpussy"|"bc blowjob"|"group"|"bdsm, "indoors"_ swinger club event
+* _"lingerie", "indoors"_ swinger club event
+
 ## sexual acts
 ###  before
 * _"beach", "swimsuit", ["nude"]_
