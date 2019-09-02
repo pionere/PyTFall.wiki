@@ -37,7 +37,7 @@ In order to have a complete pack, you need images with the following tags:
 * _"beach", "bc handjob"_     -  l5-sr  -         event during resting on the beach (add "sex"/sx tag to restrict usage of the image)
 * _"beach"_, act              -  l5-a*  -         event on the beach. Act can be any of swimsuit, magic or sport.
 * _"formal", "no bg"_         -  c2-l1  -         guests at the fashion show event
-* clothing, _"stage"_         -  c*-l8  -         models of the fashion show. Clothing can be any of lingerie, indoor, formal, everyday, yukata, maid, swimsuit, sportswear, schoolgirl, nurse or miko
+* clothing, _"stage"_         -  c*-l8  -         models of the fashion show. Clothing can be any of lingerie, indoor, formal, everyday, maid, swimsuit, sportswear, schoolgirl or nurse
 * act, _"indoors"_            -  s*-l4  -         swinger club event. Act can be any of 2c analtoy, 2c anal, 2c vaginaltoy, 2c vaginal, bc lickpussy, bc blowjob, group or bdsm
 * _"lingerie", "indoors"_     -  c9-l4  -         swinger club event.
 
@@ -85,7 +85,7 @@ Here is a list of currently used configurations ( '|' means either-or):
 * _"beach", "bc handjob"|"bc blowjob"|"bc footjob"|"bc titsjob"_ - beach event
 * _"beach"|"no bg", "sport"|"magic"|"swimsuit"_ - beach competition
 * _"formal", "no bg", "eating"_ - guests at the fashion show event
-* _"lingerie"|"indoor"|"formal"|"everyday"|"yukata"|"maid"|"swimsuit"|"sportswear"|"schoolgirl"|"nurse"|"miko", "stage", "revealing"_ models of the fashion show.
+* _"lingerie"|"indoor"|"formal"|"everyday"|"maid"|"swimsuit"|"sportswear"|"schoolgirl"|"nurse", "stage", "revealing"_ models of the fashion show.
 * _"2c analtoy"|"2c anal"|"2c vaginaltoy"|"2c vaginal"|"bc lickpussy"|"bc blowjob"|"group"|"bdsm, "indoors"_ swinger club event
 * _"lingerie", "indoors"_ swinger club event
 
